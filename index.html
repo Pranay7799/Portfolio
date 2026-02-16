@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pranay Koli | Portfolio</title>
+
+<link rel="stylesheet" href="index.css">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Devicon (original skill logos) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+
+<!-- Swiper -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-text">
+    <h3>HI, I’M</h3>
+    <h1>PRANAY KOLI</h1>
+    <h4>Computer Science Student</h4>
+    <p>
+      Passionate Web & Software Developer.<br>
+      Java & Spring Boot enthusiast building scalable,
+      user-centric applications.
+    </p>
+
+    <a href="#projects" class="btn-red">VIEW PROJECTS</a>
+  </div>
+
+ <div class="hero-image">
+  <div class="tech-circle">
+    <img src="Past.jpg" alt="Pranay Koli">
+  </div>
+</div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>SKILLS</h2>
+
+  <div class="swiper skills-slider">
+    <div class="swiper-wrapper">
+
+      <div class="swiper-slide skill-box">
+        <i class="devicon-html5-plain colored"></i>
+        <p>HTML</p>
+      </div>
+
+      <div class="swiper-slide skill-box">
+        <i class="devicon-css3-plain colored"></i>
+        <p>CSS</p>
+      </div>
+
+      <div class="swiper-slide skill-box">
+        <i class="devicon-javascript-plain colored"></i>
+        <p>JavaScript</p>
+      </div>
+
+      <div class="swiper-slide skill-box">
+        <i class="devicon-java-plain colored"></i>
+        <p>Java</p>
+      </div>
+
+      <div class="swiper-slide skill-box">
+        <i class="devicon-python-plain colored"></i>
+        <p>Python</p>
+      </div>
+
+      <div class="swiper-slide skill-box">
+        <i class="devicon-mysql-plain colored"></i>
+        <p>MySQL</p>
+      </div>
+
+      <div class="swiper-slide skill-box">
+        <i class="devicon-spring-plain colored"></i>
+        <p>Spring</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>PROJECTS</h2>
+
+  <div class="project-container">
+    <div class="project-card">
+      <i class="fa-solid fa-blog"></i>
+      <h5>Blog Writing System</h5>
+      <p>Java MVC based blogging platform.</p>
+    </div>
+
+    <div class="project-card">
+      <i class="fa-solid fa-briefcase"></i>
+      <h5>Job Portal</h5>
+      <p>Spring Boot job portal with role-based access.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>CONTACT</h2>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Message" required></textarea>
+    <button class="btn-red">SEND MESSAGE</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 PRANAY KOLI
+</footer>
+
+<!-- Swiper -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+new Swiper(".skills-slider", {
+  slidesPerView: 4,
+  spaceBetween: 30,
+  loop: true,
+  autoplay: { delay: 1600 },
+  breakpoints: {
+    0: { slidesPerView: 2 },
+    768: { slidesPerView: 3 },
+    1024: { slidesPerView: 4 }
+  }
+});
+</script>
+
+</body>
+</html>
